@@ -1,5 +1,5 @@
 import Character from './Character.js';
-import Team from './team.js';
+import Team from './Team.js';
 
 describe('Team', () => {
   let team;
